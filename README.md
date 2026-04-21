@@ -88,5 +88,4 @@ Make it so the top right of the server container has the Price term (Monthly, Qu
 - I really like the design and layout for auth pages already, looks really good.
 - only 1 thing i would change is adding the Slider bar for buying proxies.
 
-![img_7.png](imgs/img_7.png)
-
+![img_1.png](imgs/img_1_final.png)
